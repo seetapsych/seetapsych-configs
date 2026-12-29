@@ -28,6 +28,15 @@ configs:
       - name: FaceMesh-MediaPipe
         provides: [face/mesh]
 
+  - name: 6DRepNet Head Pose
+    version: "1.0"
+    description: 6DRepNet single-image head pose estimation regressing a 6D rotation representation and decomposing it into per-face pitch/yaw/roll Euler angles in degrees.
+    download_url: https://raw.githubusercontent.com/seetapsych/seetapsych-face-hub/main/seetapsych_face_hub/modules/headpose.yml
+    homepage: https://github.com/seetapsych/seetapsych-face-hub
+    packages:
+      - name: FacePose-6DRepNet
+        provides: [face/pose]
+
   - name: SeetaDenseLandmarks
     version: "1.0"
     description: Predict 280-point dense facial landmarks from face bounding box or sparse facial landmarks with optional second-pass refinement.

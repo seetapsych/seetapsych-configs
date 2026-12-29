@@ -2,8 +2,8 @@
 
 This document collects all default recommended integrated modules for `seetapsych-lib`.
 
-- **Total configs**: 11
-- **Generated at**: 2026-09-18 14:37:19
+- **Total configs**: 12
+- **Generated at**: 2026-12-29 19:30:35
 - **How to install**: Run `seetapsych-manager download`
   (or `python -m seetapsych_lib.manager download`)
   to fetch and install every module into the default config directory.
@@ -15,6 +15,7 @@ This document collects all default recommended integrated modules for `seetapsyc
 | InsightFace's RetinaFace | 1.0 | InsightFace Buffalo RetinaFace detector with face bounding box and 5-point landmark detection featuring 500M / 2.5G / 10G FLOPs model variants. | **FaceDetection**<br>**-RetinaFace(InsightFace)**:<br>&nbsp;&nbsp;`face/detection`<br>&nbsp;&nbsp;`face/landmarks` | [Download](https://raw.githubusercontent.com/seetapsych/seetapsych-face-hub/main/seetapsych_face_hub/modules/insightface/retinaface.yml) | [Homepage](https://github.com/seetapsych/seetapsych-face-hub) |
 | InsightFace's ArcFace | 1.0 | InsightFace Buffalo face feature extraction via ArcFace producing L2-normalized 512-dim embeddings. | **FaceFeature**<br>**-ArcFace(InsightFace)**:<br>&nbsp;&nbsp;`face/feature` | [Download](https://raw.githubusercontent.com/seetapsych/seetapsych-face-hub/main/seetapsych_face_hub/modules/insightface/arcface.yml) | [Homepage](https://github.com/seetapsych/seetapsych-face-hub) |
 | MediaPipe Face Detection & Face Mesh | 1.0 | MediaPipe Tasks face detection and 468-point 3D face mesh landmarking via BlazeFace short/full-range models. Two packages share one yml. | **FaceDetection**<br>**-MediaPipe**:<br>&nbsp;&nbsp;`face/detection`<br>**FaceMesh**<br>**-MediaPipe**:<br>&nbsp;&nbsp;`face/mesh` | [Download](https://raw.githubusercontent.com/seetapsych/seetapsych-face-hub/main/seetapsych_face_hub/modules/mediapipe.yml) | [Homepage](https://github.com/seetapsych/seetapsych-face-hub) |
+| 6DRepNet Head Pose | 1.0 | 6DRepNet single-image head pose estimation regressing a 6D rotation representation and decomposing it into per-face pitch/yaw/roll Euler angles in degrees. | **FacePose**<br>**-6DRepNet**:<br>&nbsp;&nbsp;`face/pose` | [Download](https://raw.githubusercontent.com/seetapsych/seetapsych-face-hub/main/seetapsych_face_hub/modules/headpose.yml) | [Homepage](https://github.com/seetapsych/seetapsych-face-hub) |
 | SeetaDenseLandmarks | 1.0 | Predict 280-point dense facial landmarks from face bounding box or sparse facial landmarks with optional second-pass refinement. | **DenseLandmarks[280]**<br>**-Seeta**:<br>&nbsp;&nbsp;`face/dense_landmarks` | [Download](https://raw.githubusercontent.com/seetapsych/seetapsych-face-ex/main/seetapsych_face_ex/modules/dense_landmarks.yml) | [Homepage](https://github.com/seetapsych/seetapsych-face-ex) |
 | Emotions (SeetaEmoNet) | 1.0 | Multi-task facial affect estimation covering action units, categorical expressions, and continuous valence-arousal dimensions. | **Emotions**<br>**-SeetaEmoNet**:<br>&nbsp;&nbsp;`face/action_units`<br>&nbsp;&nbsp;`face/expression`<br>&nbsp;&nbsp;`face/dimensional_affect` | [Download](https://raw.githubusercontent.com/seetapsych/seetapsych-emo/main/seetapsych_emo/modules/emonet.yml) | [Homepage](https://github.com/seetapsych/seetapsych-emo) |
 | AdaChrom | 1.0 | Model-free rPPG heart rate estimation using adaptive chrominance analysis on skin ROI. | **HeartRate**<br>**-AdaChrom**:<br>&nbsp;&nbsp;`face/heart_rate` | [Download](https://raw.githubusercontent.com/seetapsych/seetapsych-hertz/main/seetapsych_hertz/modules/ada-chrom.yml) | [Homepage](https://github.com/seetapsych/seetapsych-hertz) |
